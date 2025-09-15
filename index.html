@@ -1,171 +1,175 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Password Protected Page</title>
   <style>
     body {
       margin: 0;
       padding: 0;
-      background-image: url('https://i.pinimg.com/originals/ec/b9/2d/ecb92d18c7855c986a5571c1b6f7cad2.jpg'); /* ইমেজের লিংক এখানে দাও */
-      background-size: cover;      /* ইমেজ স্ক্রিন ফিট করবে */
+      background-image: url('https://i.pinimg.com/originals/ec/b9/2d/ecb92d18c7855c986a5571c1b6f7cad2.jpg');
+      background-size: cover;
       background-repeat: no-repeat;
-      background-position: center center;  /* ইমেজ সেন্টারে থাকবে */
-      min-height: 100vh;           /* পুরো স্ক্রিন হাইট */
+      background-position: center center;
+      min-height: 100vh;
+      font-family: Arial, sans-serif;
     }
-    .main{color:white;
-        text-shadow: 1px 1px 5px rgb(245, 241, 241);
-        
-          margin: 0px;
-          text-align: center;}
-    .name{font-size: 50px;}
+    .main {
+      color: white;
+      text-shadow: 1px 1px 5px rgb(245, 241, 241);
+      margin: 0;
+      text-align: center;
+    }
+    .name {
+      font-size: 40px;
+    }
     #content {
       display: none;
       background-color: white;
-    
       width: 90%;
-      border-radius: 5px;
-
-   
-     
-    }
-    .password{padding: 10px;
-      font-size: 16px;
-      margin: 0px 0;
-      text-align: center;
-      color:rgb(18, 150, 64);
-      width:70%;
-      border:2px solid rgb(250, 250, 250);
-      border-radius:5px;}
-    input[type="password"], button {
-      padding: 10px;
-      font-size: 16px;
-      margin: 0px 0;
-      maxlength:7;
-      text-align: center;
-      color: rgb(6, 85, 39);
-      width:70%;
-      border:2px solid rgb(250, 250, 250);
-      border-radius:5px;
-      cursor: pointer;
-    }
-    .pass{background-color:rgba(0,0,0,0.4);
-      width:90%;
-      border:solid 2px rgb(255, 255, 255);
+      max-width: 500px;
       border-radius: 10px;
       padding: 20px;
-      color:white;}
-      .log{margin-top:-20px;}
-      .succ{color:#0a806a;
-        padding: 20px;
-        margin-top:-20px;
-        text-align: justify;
-        
-
-            }
-
-     .visit{color:white;
-            background-color:blue;
-            width:60%;
-            padding:10px;
-            border-radius: 5px;
-            font-size: 30px;
-            cursor: pointer;
-            
-
-            }  
-
-    .cancel{color:white;
-            background-color:green;
-            width:20%;
-            padding:10px;
-            border-radius: 5px;
-            cursor:pointer;}
-
-          .a{text-decoration: none;}  
-         
+    }
+    input[type="password"], input[type="number"], button {
+      padding: 10px;
+      font-size: 16px;
+      margin: 10px 0;
+      text-align: center;
+      width: 80%;
+      max-width: 300px;
+      border: 2px solid #f5f5f5;
+      border-radius: 5px;
+    }
+    button {
+      background-color: #0a806a;
+      color: white;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      background-color: #055345;
+    }
+    .pass {
+      background-color: rgba(0,0,0,0.6);
+      width: 90%;
+      max-width: 500px;
+      border: solid 2px white;
+      border-radius: 10px;
+      padding: 20px;
+      color: white;
+    }
+    .succ {
+      color: #0a806a;
+      padding: 10px;
+      text-align: justify;
+    }
+    .visit {
+      color: white;
+      background-color: blue;
+      width: 80%;
+      padding: 10px;
+      border-radius: 5px;
+      font-size: 20px;
+      cursor: pointer;
+      margin: 10px auto;
+      text-align: center;
+    }
+    .cancel {
+      color: white;
+      background-color: red;
+      width: 40%;
+      padding: 10px;
+      border-radius: 5px;
+      cursor: pointer;
+      text-align: center;
+      margin: 15px auto;
+    }
+    .a {
+      text-decoration: none;
+    }
+    @media (max-width: 600px) {
+      .name { font-size: 28px; }
+      .visit { font-size: 18px; }
+    }
   </style>
 </head>
-<body bgcolor="gray"><div class="main">
-
-  <p class="name">Tara ma jatri nibas</p>
-  
-
-
-
-</div>
-<p style="color:white;text-align:center;font-size:25px;margin-top: -35px;;">Kakdwip, Lot no 8-Golpark, South 24 PGS, West bengal -743347</p>
-<br><br>
-<center>
-<div class="pass">
-<image src="https://cdn-icons-png.flaticon.com/512/295/295128.png" width="20%" height="20%" 
-style=" border-radius:100px; border:solid white 2px"
->
-
-
-  <h1>Loging</h1>
-  <p class="log">Log in to go to the main website.</p>
-  <div id="login">
-    <input type="Number" class="password" placeholder="Enter Your ID" required><br><br>
-    <input type="password" id="password" placeholder="Enter Password" required><br><br>
-    <button onclick="checkPassword()">Submit</button>
+<body>
+  <div class="main">
+    <p class="name">Tara ma jatri nibas</p>
   </div>
+  <p style="color:white;text-align:center;font-size:18px;margin-top:-15px;">
+    Kakdwip, Lot no 8-Golpark, South 24 PGS, West Bengal -743347
+  </p>
 
-  <div id="content">
-   <image src="https://cdn-icons-gif.flaticon.com/17702/17702130.gif" height="130px">
-    <h1><font color="green">Sucsessfully</font></h1><center>
-    <p class="succ">Thank you very much for logging in to the page. Click Visit Now to go to my website.</p></center>
+  <center>
+    <div class="pass">
+      <img src="https://cdn-icons-png.flaticon.com/512/295/295128.png" width="100" height="100"
+        style="border-radius:100px; border:solid white 2px">
+      <h1>Login</h1>
+      <p>Log in to go to the main website.</p>
+      <div id="login">
+        <input type="number" id="userid" placeholder="Enter Your ID" required><br>
+        <input type="password" id="password" placeholder="Enter Password" required><br>
+        <button onclick="checkLogin()">Submit</button>
+      </div>
 
-    <a href="https://suman9907bit.github.io/Jana-online-service-/" target="blank" class="a"><div class="visit">
-  Hotel Data Entry</div></a><br>
+      <div id="content">
+        <img src="https://cdn-icons-gif.flaticon.com/17702/17702130.gif" height="100px">
+        <h2 style="color:green;">Successfully Logged In</h2>
+        <p class="succ">Thank you very much for logging in to the page. Click Visit Now to go to my website.</p>
 
-<a href="https://suman9907bit.github.io/Jana-online-service-/" target="blank" class="a"><div class="visit">
-    Dacuments Veryfication</div></a><br>
+        <a href="https://hotelinfo.wb.gov.in/bifm/login.asp" target="_blank" class="a">
+          <div class="visit">Hotel Data Entry</div>
+        </a>
 
+        <a href="https://suman9907bit.github.io/Jana-online-service-/" target="_blank" class="a">
+          <div class="visit">Documents Verification</div>
+        </a>
 
-    <a href="https://suman9907bit.github.io/Jana-online-service-/" target="blank" class="a"><div class="visit">
-    .......</div></a>
+        <a href="https://suman9907bit.github.io/Jana-online-service-/" target="_blank" class="a">
+          <div class="visit">Other Service</div>
+        </a>
 
-
-
-
-&nbsp;&nbsp;&nbsp;&nbsp;
-     <a href="#" class="a"><div class="cancel">
-    Cancel</div></a>
-
-    
-<br><br>
-
-  </div><br><br>
-</div></center>
+        <a href="#" class="a">
+          <div class="cancel" onclick="location.reload()">Cancel</div>
+        </a>
+      </div>
+    </div>
+  </center>
 
   <script>
-    function checkPassword() {
+    function checkLogin() {
+      const userId = document.getElementById("userid").value;
       const password = document.getElementById("password").value;
-      const correctPassword = "504";
 
-      if (password === correctPassword) {
+      // এখানে multi-user ID এবং Password লিস্ট
+      const users = [
+        { id: "12345", pass: "504" },
+        { id: "67890", pass: "9090" },
+        { id: "11111", pass: "2222" }
+      ];
+
+      const matchedUser = users.find(user => user.id === userId && user.pass === password);
+
+      if (matchedUser) {
         document.getElementById("content").style.display = "block";
         document.getElementById("login").style.display = "none";
       } else {
-        alert("Wrong password!");
+        alert("Wrong ID or Password!");
         document.getElementById("password").value = "";
       }
     }
-  </script><br><br><br>
+  </script>
 
-<center>
-  <div style="background-color:rgba(0,0,0,0.2);width: 95%;border-radius: 5px;border:2px solid rgb(20, 107, 138);"><br>
-   <font size="10px" color="white">📢 </font> 
-  <marquee style="background-color:rgba(0,0,0,0.4);width:90%;color:white;border-radius: 20px;height:30px;border:1px solid white;">
-    
-    📢 নোটিশ: সাইটটিতে লগইন করতে হলে অনুমোদিত পাসওয়ার্ড থাকা আবশ্যক। Only for owner use.
-  
-  </marquee><br><br></center>
-</biv><br>
-
-  
-
-  
-  <br><br><br>
+  <br>
+  <center>
+    <div style="background-color:rgba(0,0,0,0.4);width:90%;border-radius:10px;border:2px solid #146b8a;padding:10px;">
+      <marquee style="background-color:rgba(0,0,0,0.6);width:95%;color:white;border-radius:10px;height:30px;line-height:30px;">
+        📢 নোটিশ: সাইটটিতে লগইন করতে হলে অনুমোদিত ID এবং Password থাকা আবশ্যক। Only for owner use.
+      </marquee>
+    </div>
+  </center>
 </body>
 </html>
